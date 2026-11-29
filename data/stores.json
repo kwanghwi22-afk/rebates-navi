@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -2446,7 +2446,7 @@
    "name": "Qoo10",
    "kana": "キューテン",
    "name_en": "Qoo10",
-   "reward": "5.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -4758,7 +4758,7 @@
    "name": "オリーブヤング公式ストア",
    "kana": "オリーブヤング",
    "name_en": "oliveyoung",
-   "reward": "7.5%",
+   "reward": "12.5%",
    "reward_was": ""
   },
   {
