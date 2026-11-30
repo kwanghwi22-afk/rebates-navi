@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -62,7 +62,7 @@
    "name": "ADO電動アシスト自転車",
    "kana": "アドデンドウアシストジテンシャ",
    "name_en": "ADO EBIKE",
-   "reward": "3.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -166,7 +166,7 @@
    "name": "Accor Plus",
    "kana": "アコープラス",
    "name_en": "Accor Plus",
-   "reward": "5.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -390,7 +390,7 @@
    "name": "BROOKS",
    "kana": "ブルックス",
    "name_en": "BROOKS",
-   "reward": "7.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -1094,7 +1094,7 @@
    "name": "FlexiSpot",
    "kana": "フレキシスポット",
    "name_en": "FlexiSpot",
-   "reward": "6.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -1430,7 +1430,7 @@
    "name": "JALカードCLUB EST（3種）",
    "kana": "ジャルカード",
    "name_en": "JAL CARD",
-   "reward": "7,000pt",
+   "reward": "4,950pt",
    "reward_was": ""
   },
   {
@@ -1438,7 +1438,7 @@
    "name": "JALカードVISA（2種）",
    "kana": "ジャルカード",
    "name_en": "JAL CARD",
-   "reward": "5,000pt",
+   "reward": "2,740pt",
    "reward_was": ""
   },
   {
@@ -1446,7 +1446,7 @@
    "name": "JALカードnavi",
    "kana": "ジャルカード",
    "name_en": "JAL CARD",
-   "reward": "2,500pt",
+   "reward": "2,055pt",
    "reward_was": ""
   },
   {
@@ -1454,7 +1454,7 @@
    "name": "JALカードsuica（3種）",
    "kana": "ジャルカード",
    "name_en": "JAL CARD",
-   "reward": "2,750pt",
+   "reward": "2,740pt",
    "reward_was": ""
   },
   {
@@ -1462,7 +1462,7 @@
    "name": "JALカード（CLUB-A・ゴールド）",
    "kana": "ジャルカード",
    "name_en": "JAL CARD",
-   "reward": "7,750pt",
+   "reward": "4,950pt",
    "reward_was": ""
   },
   {
@@ -2454,7 +2454,7 @@
    "name": "Qualit",
    "kana": "クオリット",
    "name_en": "Qualit",
-   "reward": "7.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -2798,7 +2798,7 @@
    "name": "Shoplist",
    "kana": "ショップリスト",
    "name_en": "shoplist",
-   "reward": "4.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -2990,7 +2990,7 @@
    "name": "Travelist（国内格安航空券）",
    "kana": "トラベリスト",
    "name_en": "TRAVELIST",
-   "reward": "4.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -3390,7 +3390,7 @@
    "name": "atmos公式サイト",
    "kana": "アトモス",
    "name_en": "atmos",
-   "reward": "4.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -3486,7 +3486,7 @@
    "name": "est（エスト）公式オンラインショップ",
    "kana": "エスト",
    "name_en": "est",
-   "reward": "6.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -3494,7 +3494,7 @@
    "name": "every frecious",
    "kana": "エブリィフレシャス",
    "name_en": "every frecious",
-   "reward": "10,000pt",
+   "reward": "5,000pt",
    "reward_was": ""
   },
   {
@@ -5806,7 +5806,7 @@
    "name": "ディズニー英語システム",
    "kana": "ディズニーエイゴシステム",
    "name_en": "Disney english system",
-   "reward": "200pt",
+   "reward": "100pt",
    "reward_was": ""
   },
   {
@@ -6070,7 +6070,7 @@
    "name": "ヒューマンアカデミー通信講座",
    "kana": "ヒューマンアカデミーツウシンコウザ",
    "name_en": "humanacademy tsushinkouza",
-   "reward": "7.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -6174,7 +6174,7 @@
    "name": "フェリシモ",
    "kana": "フェリシモ",
    "name_en": "felissimo",
-   "reward": "7.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6294,7 +6294,7 @@
    "name": "プーマ公式ストア",
    "kana": "プーマ",
    "name_en": "puma",
-   "reward": "7.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -6502,7 +6502,7 @@
    "name": "マルイウェブチャネル",
    "kana": "マルイ",
    "name_en": "marui",
-   "reward": "4.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -6838,7 +6838,7 @@
    "name": "レンズアップル",
    "kana": "レンズアップル",
    "name_en": "lensapple",
-   "reward": "4.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6998,7 +6998,7 @@
    "name": "九州お取り寄せ本舗",
    "kana": "キュウシュウオトリヨセホンポ",
    "name_en": "kyuusyuu otoriyose honnpo",
-   "reward": "9.0%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -7030,7 +7030,7 @@
    "name": "伊藤久右衛門",
    "kana": "イトウキュウエモン",
    "name_en": "itohkyuemon",
-   "reward": "7.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -7038,7 +7038,7 @@
    "name": "元禄三年創業　山本山",
    "kana": "ヤマモトヤマ",
    "name_en": "yamamotoyama",
-   "reward": "7.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -7086,7 +7086,7 @@
    "name": "大阪王将公式通販 本店",
    "kana": "オオサカオウショウ",
    "name_en": "OSAKA OHSHO",
-   "reward": "5.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -7462,7 +7462,7 @@
    "name": "楽天銀行口座開設",
    "kana": "ラクテンギンコウコウザカイセツ",
    "name_en": "Rakuten bank",
-   "reward": "1,500pt",
+   "reward": "225pt",
    "reward_was": ""
   },
   {
@@ -7510,7 +7510,7 @@
    "name": "生協の宅配 パルシステム",
    "kana": "セイキョウノタクハイ パルシステム",
    "name_en": "Pal System",
-   "reward": "1,000pt",
+   "reward": "429pt",
    "reward_was": ""
   },
   {
@@ -7638,7 +7638,7 @@
    "name": "衹園辻利",
    "kana": "ギオンツジリ",
    "name_en": "Giontsujiri",
-   "reward": "7.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -7646,7 +7646,7 @@
    "name": "西川ストア公式",
    "kana": "ニシカワストアコウシキ",
    "name_en": "nishikawastorekoushiki",
-   "reward": "8.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
