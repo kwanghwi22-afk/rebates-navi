@@ -38,7 +38,7 @@
    "name": "@cosme SHOPPING",
    "kana": "アットコスメ",
    "name_en": "＠cosme",
-   "reward": "2.0%",
+   "reward": "1.0%",
    "reward_was": ""
   },
   {
@@ -2342,7 +2342,7 @@
    "name": "PLST",
    "kana": "プラステ",
    "name_en": "plst",
-   "reward": "1.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5242,14 +5242,6 @@
    "reward_was": ""
   },
   {
-   "slug": "sunspel.com",
-   "name": "サンスペル公式オンライン",
-   "kana": "サンスペル",
-   "name_en": "Sunspel",
-   "reward": "最大2.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "sundaymountain.com",
    "name": "サンデーマウンテン",
    "kana": "サンデーマウンテン",
@@ -6338,14 +6330,6 @@
    "reward_was": ""
   },
   {
-   "slug": "benesse.com",
-   "name": "ベネッセコーポレーション",
-   "kana": "ベネッセコーポレーション",
-   "name_en": "benesse",
-   "reward": "600pt",
-   "reward_was": ""
-  },
-  {
    "slug": "babyrenta.com",
    "name": "ベビレンタ",
    "kana": "ベビレンタ",
@@ -6782,7 +6766,7 @@
    "name": "レゴ公式サイト",
    "kana": "レゴ",
    "name_en": "LEGO",
-   "reward": "4.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -7606,7 +7590,7 @@
    "name": "花西子（FLORASIS）",
    "kana": "フローラシス",
    "name_en": "FLORASIS",
-   "reward": "7.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
