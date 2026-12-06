@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -254,7 +254,7 @@
    "name": "Apple公式サイト",
    "kana": "アップル",
    "name_en": "apple",
-   "reward": "5.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -422,7 +422,7 @@
    "name": "Booking.com",
    "kana": "ブッキングドットコム",
    "name_en": "Booking.com",
-   "reward": "7.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -1070,7 +1070,7 @@
    "name": "FREAK'S STORE（デイトナパーク）",
    "kana": "フリークスストア（デイトナパーク）",
    "name_en": "FREAK'S STORE（デイトナパーク）",
-   "reward": "9.0%",
+   "reward": "13.0%",
    "reward_was": ""
   },
   {
@@ -1310,7 +1310,7 @@
    "name": "HP公式オンラインストア",
    "kana": "エイチピー",
    "name_en": "HP",
-   "reward": "10.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -1822,7 +1822,7 @@
    "name": "LOHACO",
    "kana": "ロハコ",
    "name_en": "LOHACO",
-   "reward": "2.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -2094,7 +2094,7 @@
    "name": "NARS公式オンラインショップ",
    "kana": "ナーズ",
    "name_en": "NARS",
-   "reward": "9.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -2342,7 +2342,7 @@
    "name": "PLST",
    "kana": "プラステ",
    "name_en": "plst",
-   "reward": "4.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -2614,7 +2614,7 @@
    "name": "SHEIN（シーイン）【海外ストア】",
    "kana": "シーイン",
    "name_en": "SHEIN",
-   "reward": "最大18.0%",
+   "reward": "最大16.0%",
    "reward_was": ""
   },
   {
@@ -2750,7 +2750,7 @@
    "name": "Samsungオンラインショップ",
    "kana": "サムスン",
    "name_en": "Samsung",
-   "reward": "13.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -4214,7 +4214,7 @@
    "name": "アディダス｜adidas 公式オンラインショップ",
    "kana": "アディダス",
    "name_en": "adidas",
-   "reward": "7.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4430,7 +4430,7 @@
    "name": "イオンコンパストラベルモール 全国レンタカー",
    "kana": "イオンコンパストラベルモールゼンコクレンタカー",
    "name_en": "AEON COMPASS Travel Mall Nationwide Rent A Car",
-   "reward": "1.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -4638,7 +4638,7 @@
    "name": "エクスペディア（ホテル）",
    "kana": "エクスペディア",
    "name_en": "Expedia",
-   "reward": "15.5%",
+   "reward": "12.5%",
    "reward_was": ""
   },
   {
@@ -4758,7 +4758,7 @@
    "name": "オリーブヤング公式ストア",
    "kana": "オリーブヤング",
    "name_en": "oliveyoung",
-   "reward": "7.5%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -6062,7 +6062,7 @@
    "name": "ビックカメラ.com",
    "kana": "ビックカメラ",
    "name_en": "biccamera",
-   "reward": "4.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6382,7 +6382,7 @@
    "name": "ホテルズドットコム",
    "kana": "ホテルズドットコム",
    "name_en": "Hotels.com",
-   "reward": "10.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -6430,7 +6430,7 @@
    "name": "マウスコンピューター",
    "kana": "マウスコンピューター",
    "name_en": "mousecomputer",
-   "reward": "12.0%",
+   "reward": "15.0%",
    "reward_was": ""
   },
   {
@@ -7366,7 +7366,7 @@
    "name": "楽天トラベル",
    "kana": "ラクテントラベル",
    "name_en": "rakuten travel",
-   "reward": "3.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -7654,7 +7654,7 @@
    "name": "資生堂オンラインストア",
    "kana": "シセイドウオンラインストア",
    "name_en": "shiseido onlinstore",
-   "reward": "10.0%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -7686,7 +7686,7 @@
    "name": "近畿日本ツーリスト　国内",
    "kana": "キンキニホンツーリースト コクナイ",
    "name_en": "kinkinihon tourist kokunai",
-   "reward": "5.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
