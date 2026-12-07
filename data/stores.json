@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -422,7 +422,7 @@
    "name": "Booking.com",
    "kana": "ブッキングドットコム",
    "name_en": "Booking.com",
-   "reward": "11.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -1070,7 +1070,7 @@
    "name": "FREAK'S STORE（デイトナパーク）",
    "kana": "フリークスストア（デイトナパーク）",
    "name_en": "FREAK'S STORE（デイトナパーク）",
-   "reward": "13.0%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -1310,7 +1310,7 @@
    "name": "HP公式オンラインストア",
    "kana": "エイチピー",
    "name_en": "HP",
-   "reward": "11.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -1642,6 +1642,14 @@
    "reward_was": ""
   },
   {
+   "slug": "keenfootwear.jp",
+   "name": "KEEN",
+   "kana": "キーン",
+   "name_en": "KEEN",
+   "reward": "6.0%",
+   "reward_was": ""
+  },
+  {
    "slug": "keurig.jp",
    "name": "KEURIG（キューリグ）",
    "kana": "キューリグ",
@@ -1822,7 +1830,7 @@
    "name": "LOHACO",
    "kana": "ロハコ",
    "name_en": "LOHACO",
-   "reward": "4.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -2094,7 +2102,7 @@
    "name": "NARS公式オンラインショップ",
    "kana": "ナーズ",
    "name_en": "NARS",
-   "reward": "10.0%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -3086,7 +3094,7 @@
    "name": "UNITED ARROWS ONLINE",
    "kana": "ユナイテッドアローズ",
    "name_en": "UNITED ARROWS",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -3134,7 +3142,7 @@
    "name": "VAIOストア",
    "kana": "バイオ",
    "name_en": "VAIO",
-   "reward": "9.0%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
@@ -3326,7 +3334,7 @@
    "name": "agoda（アゴダ）宿泊",
    "kana": "アゴダ",
    "name_en": "agoda",
-   "reward": "7.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -4806,7 +4814,7 @@
    "name": "オーライト",
    "kana": "オーライト",
    "name_en": "Olights",
-   "reward": "6.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4838,7 +4846,7 @@
    "name": "カタログ通販ベルーナ",
    "kana": "ベルーナ",
    "name_en": "belluna",
-   "reward": "10.0%",
+   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -5271,14 +5279,6 @@
    "kana": "サンプルヒャッカテン",
    "name_en": null,
    "reward": "1.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "direct-sanwa",
-   "name": "サンワダイレクト",
-   "kana": "サンワダイレクト",
-   "name_en": "Sanwadirect",
-   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -6382,7 +6382,7 @@
    "name": "ホテルズドットコム",
    "kana": "ホテルズドットコム",
    "name_en": "Hotels.com",
-   "reward": "11.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -6430,7 +6430,7 @@
    "name": "マウスコンピューター",
    "kana": "マウスコンピューター",
    "name_en": "mousecomputer",
-   "reward": "15.0%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
