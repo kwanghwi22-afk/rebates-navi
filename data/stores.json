@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -1046,7 +1046,7 @@
    "name": "Gap",
    "kana": "ギャップ",
    "name_en": "Gap",
-   "reward": "18.0%",
+   "reward": "15.0%",
    "reward_was": ""
   },
   {
@@ -1246,7 +1246,7 @@
    "name": "ISETAN BEAUTY online",
    "kana": "イセタンビューティーオンライン",
    "name_en": "ISETAN BEAUTY online",
-   "reward": "7.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -1414,7 +1414,7 @@
    "name": "JTB国内旅行",
    "kana": "ジェイティービー",
    "name_en": "JTB",
-   "reward": "3.0%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -1806,7 +1806,7 @@
    "name": "MUSINSA",
    "kana": null,
    "name_en": "MUSINSA",
-   "reward": "17.0%",
+   "reward": "15.0%",
    "reward_was": ""
   },
   {
@@ -2806,7 +2806,7 @@
    "name": "Trip.com（ホテル）",
    "kana": "トリップドットコムホテル",
    "name_en": "Trip.com hotel",
-   "reward": "13.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -2814,7 +2814,7 @@
    "name": "Trip.com（航空券）",
    "kana": "トリップドットコムコウクウケン",
    "name_en": "Trip.com koukuken",
-   "reward": "9.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -3158,6 +3158,14 @@
    "name": "au PAY カード",
    "kana": "エーユーペイカード",
    "name_en": "au PAY card",
+   "reward": "1,000pt",
+   "reward_was": ""
+  },
+  {
+   "slug": "kddi-fs.com-function-promotion-goldlp",
+   "name": "au PAY ゴールドカード",
+   "kana": "エーユーペイゴールドカード",
+   "name_en": "au PAY gold card",
    "reward": "1,000pt",
    "reward_was": ""
   },
@@ -3510,7 +3518,7 @@
    "name": "【DEPACO】大丸松坂屋コスメオンラインストア",
    "kana": "デパコダイマルマツザカヤコスメオンラインストア",
    "name_en": "DEPACOdaimarumatsuzakayacosmeonlinestore",
-   "reward": "10.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
