@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -70,6 +70,14 @@
    "name": "ALBUMオンラインストア",
    "kana": "アルバム",
    "name_en": "ALBUM",
+   "reward": "5.0%",
+   "reward_was": ""
+  },
+  {
+   "slug": "amazingcre.jp",
+   "name": "AMAZINGCRE",
+   "kana": "アメイジングクリー",
+   "name_en": "AMAZINGCRE",
    "reward": "5.0%",
    "reward_was": ""
   },
@@ -454,7 +462,7 @@
    "name": "COCORO STORE",
    "kana": "ココロストア",
    "name_en": "COCORO STORE",
-   "reward": "1.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -622,7 +630,7 @@
    "name": "DHC",
    "kana": "ディーエイチシー",
    "name_en": "dhc",
-   "reward": "8.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -910,7 +918,7 @@
    "name": "FMV Store",
    "kana": "エフエムブイ ストア",
    "name_en": "FMV Store",
-   "reward": "8.0%",
+   "reward": "13.0%",
    "reward_was": ""
   },
   {
@@ -1210,6 +1218,14 @@
    "reward_was": ""
   },
   {
+   "slug": "hopegoo.com",
+   "name": "HopeGoo",
+   "kana": "ホープグー",
+   "name_en": "HopeGoo",
+   "reward": "最大10.0%",
+   "reward_was": ""
+  },
+  {
    "slug": "hostelworld.com",
    "name": "Hostelworld",
    "kana": "ホステルワールド",
@@ -1246,7 +1262,15 @@
    "name": "ISETAN BEAUTY online",
    "kana": "イセタンビューティーオンライン",
    "name_en": "ISETAN BEAUTY online",
-   "reward": "10.0%",
+   "reward": "7.0%",
+   "reward_was": ""
+  },
+  {
+   "slug": "insta360",
+   "name": "Insta360",
+   "kana": "インスタサンロクマル",
+   "name_en": "Insta360",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -1414,7 +1438,7 @@
    "name": "JTB国内旅行",
    "kana": "ジェイティービー",
    "name_en": "JTB",
-   "reward": "3.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -1754,6 +1778,14 @@
    "reward_was": ""
   },
   {
+   "slug": "mdlmake.shop",
+   "name": "MDL",
+   "kana": "エムディーエル",
+   "name_en": "MDL",
+   "reward": "1.0%",
+   "reward_was": ""
+  },
+  {
    "slug": "mogustore.com",
    "name": "MOGUストア",
    "kana": "モグストア",
@@ -1871,14 +1903,6 @@
    "kana": "ミニスフォーラム",
    "name_en": "Minisforum",
    "reward": "2.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "momastore",
-   "name": "MoMA Design Store",
-   "kana": "モーマデザインストア",
-   "name_en": "MoMA Design Store",
-   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -2318,7 +2342,7 @@
    "name": "Rakuten Fashion",
    "kana": "ラクテンファッション",
    "name_en": "Rakuten Fashion",
-   "reward": "3.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -2510,7 +2534,7 @@
    "name": "SUIT SQUARE",
    "kana": "スーツスクエア",
    "name_en": "SUIT SQUARE",
-   "reward": "7.5%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -2542,7 +2566,7 @@
    "name": "Samsungオンラインショップ",
    "kana": "サムスン",
    "name_en": "Samsung",
-   "reward": "11.0%",
+   "reward": "13.0%",
    "reward_was": ""
   },
   {
@@ -2634,11 +2658,27 @@
    "reward_was": ""
   },
   {
+   "slug": "suunto.com",
+   "name": "Suunto",
+   "kana": "スント",
+   "name_en": "Suunto",
+   "reward": "4.5%",
+   "reward_was": ""
+  },
+  {
    "slug": "switchbot.com",
    "name": "SwitchBot",
    "kana": "スイッチボット",
    "name_en": "SwitchBot",
    "reward": "12.0%",
+   "reward_was": ""
+  },
+  {
+   "slug": "jp.tao.co",
+   "name": "TAO",
+   "kana": "タオ",
+   "name_en": "TAO",
+   "reward": "最大15.0%",
    "reward_was": ""
   },
   {
@@ -3310,7 +3350,7 @@
    "name": "iHerb(アイハーブ)【海外ストア】",
    "kana": "アイハーブ",
    "name_en": "iHerb",
-   "reward": "3.0%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -3814,7 +3854,7 @@
    "name": "アイロボット公式",
    "kana": "アイロボット",
    "name_en": "irobot",
-   "reward": "5.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -5262,7 +5302,7 @@
    "name": "ソースネクスト",
    "kana": "ソースネクスト",
    "name_en": "SourceNext",
-   "reward": "最大18.0%",
+   "reward": "最大18.5%",
    "reward_was": ""
   },
   {
@@ -5510,7 +5550,7 @@
    "name": "ドクターシーラボ",
    "kana": "ドクターシーラボ",
    "name_en": "Dr.CiLabo",
-   "reward": "15.0%",
+   "reward": "19.0%",
    "reward_was": ""
   },
   {
@@ -5766,7 +5806,7 @@
    "name": "フェリシモ",
    "kana": "フェリシモ",
    "name_en": "felissimo",
-   "reward": "7.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6958,7 +6998,7 @@
    "name": "洋服の青山オンライン",
    "kana": "ヨウフクノアオヤマオンラインストア",
    "name_en": "youhukunoaoyamaonlinestore",
-   "reward": "7.5%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -7142,7 +7182,7 @@
    "name": "資生堂パーラー公式オンラインショップ",
    "kana": "シセイドウパーラー",
    "name_en": "shiseidoparlour",
-   "reward": "3.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
