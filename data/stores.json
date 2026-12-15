@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -190,7 +190,7 @@
    "name": "AliExpress",
    "kana": "アリエクスプレス",
    "name_en": "Aliexpress",
-   "reward": "最大3.5%",
+   "reward": "最大8.5%",
    "reward_was": ""
   },
   {
@@ -630,7 +630,7 @@
    "name": "DHC",
    "kana": "ディーエイチシー",
    "name_en": "dhc",
-   "reward": "2.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -1758,7 +1758,7 @@
    "name": "MARK & LONA",
    "kana": "マークアンドロナ",
    "name_en": "MARK & LONA",
-   "reward": "6.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -2198,7 +2198,7 @@
    "name": "Panasonic Store Plus",
    "kana": "パナソニックストアプラス",
    "name_en": "Panasonic Store Plus",
-   "reward": "1.5%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -3198,7 +3198,7 @@
    "name": "au PAY ゴールドカード",
    "kana": "エーユーペイゴールドカード",
    "name_en": "au PAY gold card",
-   "reward": "1,000pt",
+   "reward": "12,500pt",
    "reward_was": ""
   },
   {
@@ -3470,7 +3470,7 @@
    "name": "to/one(トーン)",
    "kana": "トーン",
    "name_en": "to/one",
-   "reward": "4.0%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -3846,7 +3846,7 @@
    "name": "アイロボット公式",
    "kana": "アイロボット",
    "name_en": "irobot",
-   "reward": "4.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4574,7 +4574,7 @@
    "name": "カタログ通販ベルーナ",
    "kana": "ベルーナ",
    "name_en": "belluna",
-   "reward": "7.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -5262,7 +5262,7 @@
    "name": "セルヴォーク",
    "kana": "セルヴォーク",
    "name_en": "Celvoke",
-   "reward": "3.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -5886,7 +5886,7 @@
    "name": "プーマ公式ストア",
    "kana": "プーマ",
    "name_en": "puma",
-   "reward": "4.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6014,7 +6014,7 @@
    "name": "ポーラ公式オンラインストア",
    "kana": "ポーラ",
    "name_en": "POLA",
-   "reward": "最大5.0%",
+   "reward": "最大10.0%",
    "reward_was": ""
   },
   {
@@ -6030,7 +6030,7 @@
    "name": "マイプロテイン",
    "kana": "マイプロテイン",
    "name_en": "myprotein",
-   "reward": "最大14.0%",
+   "reward": "最大8.0%",
    "reward_was": ""
   },
   {
