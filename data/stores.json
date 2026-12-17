@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -122,6 +122,14 @@
    "reward_was": ""
   },
   {
+   "slug": "antonia.it",
+   "name": "ANTONIA",
+   "kana": "アントニア",
+   "name_en": "ANTONIA",
+   "reward": "5.0%",
+   "reward_was": ""
+  },
+  {
    "slug": "g-foot.com",
    "name": "ASBeeオンラインショップ",
    "kana": "ジーフットシューズマルシェ",
@@ -226,6 +234,14 @@
    "reward_was": ""
   },
   {
+   "slug": "ankerjapan.com",
+   "name": "Anker Japan",
+   "kana": "アンカージャパン",
+   "name_en": "Anker Japan",
+   "reward": "1.5%",
+   "reward_was": ""
+  },
+  {
    "slug": "apple-store",
    "name": "Apple公式サイト",
    "kana": "アップル",
@@ -319,6 +335,14 @@
    "kana": "ビヨンド",
    "name_en": "BEYOND",
    "reward": "13,000pt",
+   "reward_was": ""
+  },
+  {
+   "slug": "boardriders.co.jp",
+   "name": "BOARDRIDERS",
+   "kana": "ボードライダーズ",
+   "name_en": "BOARDRIDERS",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -559,6 +583,14 @@
    "kana": "コミュ",
    "name_en": "Comu",
    "reward": "5.0%",
+   "reward_was": ""
+  },
+  {
+   "slug": "store.creality.com",
+   "name": "Creality",
+   "kana": "クリアリティー",
+   "name_en": "Creality",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -2970,6 +3002,14 @@
    "reward_was": ""
   },
   {
+   "slug": "vans.co.jp",
+   "name": "Vans公式オンラインストア",
+   "kana": "バンズ",
+   "name_en": "Vans",
+   "reward": "2.5%",
+   "reward_was": ""
+  },
+  {
    "slug": "veritickets.com",
    "name": "VeriTickets",
    "kana": "ヴェリチケット",
@@ -3846,7 +3886,7 @@
    "name": "アイロボット公式",
    "kana": "アイロボット",
    "name_en": "irobot",
-   "reward": "5.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -3975,6 +4015,14 @@
    "kana": "アトリエ アクナス",
    "name_en": "atelier aknas",
    "reward": "4.0%",
+   "reward_was": ""
+  },
+  {
+   "slug": "adobe.com",
+   "name": "アドビ",
+   "kana": "アドビ",
+   "name_en": "Adobe",
+   "reward": "最大7,920pt",
    "reward_was": ""
   },
   {
@@ -5038,7 +5086,7 @@
    "name": "ショップジャパン",
    "kana": "ショップジャパン",
    "name_en": "shopjapan",
-   "reward": "7.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5399,6 +5447,14 @@
    "kana": "ツヴィリング",
    "name_en": "zwilling",
    "reward": "4.5%",
+   "reward_was": ""
+  },
+  {
+   "slug": "timberland-jp",
+   "name": "ティンバーランド公式オンラインショップ",
+   "kana": "ティンバーランド",
+   "name_en": "timberland",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -6703,6 +6759,14 @@
    "kana": "ニョウガンケンサクン",
    "name_en": "nyogankensakun",
    "reward": "1,000pt",
+   "reward_was": ""
+  },
+  {
+   "slug": "yamazenbizcom.jp",
+   "name": "山善ビズコム",
+   "kana": "ヤマゼンビズコム",
+   "name_en": "Yamazen Bizcom",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
