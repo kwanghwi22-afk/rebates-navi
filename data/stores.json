@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -1078,7 +1078,7 @@
    "name": "FMV Store",
    "kana": "エフエムブイ ストア",
    "name_en": "FMV Store",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4838,7 +4838,7 @@
    "name": "オリーブヤング公式ストア",
    "kana": "オリーブヤング",
    "name_en": "oliveyoung",
-   "reward": "2.5%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -5534,7 +5534,7 @@
    "name": "スナイデルビューティ",
    "kana": "スナイデルビューティ",
    "name_en": "SNIDEL BEAUTY",
-   "reward": "3.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
