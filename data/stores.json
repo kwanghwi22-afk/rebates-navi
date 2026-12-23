@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -454,7 +454,7 @@
    "name": "Booking.com",
    "kana": "ブッキングドットコム",
    "name_en": "Booking.com",
-   "reward": "3.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -758,7 +758,7 @@
    "name": "DHC",
    "kana": "ディーエイチシー",
    "name_en": "dhc",
-   "reward": "3.5%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -1430,7 +1430,7 @@
    "name": "IHG ホテルズ & リゾート",
    "kana": "インターコンチネンタルホテルズアンドリゾート",
    "name_en": "IHG Hotels & Resorts",
-   "reward": "1.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -1526,7 +1526,7 @@
    "name": "JALパック 国内ツアー",
    "kana": "ジャルパック国内",
    "name_en": "JALPAK国内",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -1534,7 +1534,7 @@
    "name": "JALパック 海外ツアー",
    "kana": "ジャルパック海外",
    "name_en": "JALPAK海外",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -1566,7 +1566,7 @@
    "name": "JETPAC",
    "kana": "ジェットパック",
    "name_en": "JETPAC",
-   "reward": "11.0%",
+   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -1614,7 +1614,7 @@
    "name": "JTB国内旅行",
    "kana": "ジェイティービー",
    "name_en": "JTB",
-   "reward": "1.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -2310,7 +2310,7 @@
    "name": "Omio【海外ストア】",
    "kana": "オマイオ",
    "name_en": "Omio",
-   "reward": "最大2.5%",
+   "reward": "最大3.5%",
    "reward_was": ""
   },
   {
@@ -2550,7 +2550,7 @@
    "name": "Radisson Hotels",
    "kana": "ラディソンホテル",
    "name_en": "Radisson Hotel",
-   "reward": "2.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3046,7 +3046,7 @@
    "name": "Travelist（ホテル・旅館）",
    "kana": "トラベリスト",
    "name_en": "TRAVELIST",
-   "reward": "6.5%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -3054,7 +3054,7 @@
    "name": "Travelist（国内格安航空券）",
    "kana": "トラベリスト",
    "name_en": "TRAVELIST",
-   "reward": "4.5%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -3070,7 +3070,7 @@
    "name": "Traveloka",
    "kana": "トラベロカ",
    "name_en": "Traveloka",
-   "reward": "最大11.0%",
+   "reward": "最大16.5%",
    "reward_was": ""
   },
   {
@@ -3078,7 +3078,7 @@
    "name": "Trip.com（ホテル）",
    "kana": "トリップドットコムホテル",
    "name_en": "Trip.com hotel",
-   "reward": "3.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3086,7 +3086,7 @@
    "name": "Trip.com（航空券）",
    "kana": "トリップドットコムコウクウケン",
    "name_en": "Trip.com koukuken",
-   "reward": "1.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -3390,7 +3390,7 @@
    "name": "agoda（アゴダ）宿泊",
    "kana": "アゴダ",
    "name_en": "agoda",
-   "reward": "3.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3638,7 +3638,7 @@
    "name": "kkday",
    "kana": "ケイケイデイ",
    "name_en": "Kkday",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4054,7 +4054,7 @@
    "name": "びゅうトラベル（えきねっと JR東日本国内ツアー）",
    "kana": "エキネットビュウ",
    "name_en": "ekinet",
-   "reward": "2.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -4478,7 +4478,7 @@
    "name": "アールワイレンタル",
    "kana": "アールワイレンタル",
    "name_en": "R&Y Rental",
-   "reward": "5.0%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -4678,7 +4678,7 @@
    "name": "エイチ・アイ・エス",
    "kana": "エイチアイエス",
    "name_en": "HIS",
-   "reward": "1.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4694,7 +4694,7 @@
    "name": "エクスペディア（パッケージ）",
    "kana": "エクスペディア",
    "name_en": "Expedia",
-   "reward": "1.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -4702,7 +4702,7 @@
    "name": "エクスペディア（ホテル）",
    "kana": "エクスペディア",
    "name_en": "Expedia",
-   "reward": "3.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -4766,7 +4766,7 @@
    "name": "エミレーツ航空",
    "kana": "エミレーツコウクウ",
    "name_en": "Emirates",
-   "reward": "1.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -4910,7 +4910,7 @@
    "name": "カタール航空",
    "kana": "カタール航空",
    "name_en": "QatarAirways",
-   "reward": "1.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5046,7 +5046,7 @@
    "name": "クラブツーリズム",
    "kana": "クラブツーリズム",
    "name_en": "clubtourism",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -5135,14 +5135,6 @@
    "kana": "ケーズデンキ",
    "name_en": "ksdenki",
    "reward": "1.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "geo-arekore.com",
-   "name": "ゲオあれこれレンタル",
-   "kana": "ゲオあれこれレンタル",
-   "name_en": "Geoarekorerental",
-   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -5370,14 +5362,6 @@
    "reward_was": ""
   },
   {
-   "slug": "shaddy",
-   "name": "シャディギフトモール",
-   "kana": "シャディギフトモール",
-   "name_en": "shaddygiftmall",
-   "reward": "11.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "shopjapan",
    "name": "ショップジャパン",
    "kana": "ショップジャパン",
@@ -5470,7 +5454,7 @@
    "name": "スカイスキャナー",
    "kana": "スカイスキャナー",
    "name_en": "skyscanner",
-   "reward": "最大2.0%",
+   "reward": "最大4.5%",
    "reward_was": ""
   },
   {
@@ -5902,7 +5886,7 @@
    "name": "トラベルスタンダードジャパン",
    "kana": "トラベルスタンダードジャパン",
    "name_en": "travel standard japan",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -6134,7 +6118,7 @@
    "name": "ビッグホリデー　スキー＆スノボ旅行",
    "kana": "ビッグホリデー スキーアンドスノボリョコウ",
    "name_en": "Big Holiday Ski and Snowboard Ryoko",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6438,7 +6422,7 @@
    "name": "ホテルズドットコム",
    "kana": "ホテルズドットコム",
    "name_en": "Hotels.com",
-   "reward": "2.0%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -6534,7 +6518,7 @@
    "name": "マレーシア航空",
    "kana": "マレーシアコウクウ",
    "name_en": "Malaysia Airlines",
-   "reward": "2.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -7222,7 +7206,7 @@
    "name": "日本旅行",
    "kana": "ニッポンリョコウ",
    "name_en": "Nippon Travel Agency",
-   "reward": "1.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -7406,7 +7390,7 @@
    "name": "楽天トラベル",
    "kana": "ラクテントラベル",
    "name_en": "rakuten travel",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -7726,7 +7710,7 @@
    "name": "近畿日本ツーリスト　国内",
    "kana": "キンキニホンツーリースト コクナイ",
    "name_en": "kinkinihon tourist kokunai",
-   "reward": "1.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
