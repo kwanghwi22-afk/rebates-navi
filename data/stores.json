@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -130,14 +130,6 @@
    "reward_was": ""
   },
   {
-   "slug": "aoyama-gift-salon.jp",
-   "name": "AOYAMA GIFT SALON",
-   "kana": "アオヤマギフトサロン",
-   "name_en": "AOYAMAGIFTSALON",
-   "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "g-foot.com",
    "name": "ASBeeオンラインショップ",
    "kana": "ジーフットシューズマルシェ",
@@ -214,7 +206,7 @@
    "name": "Alinoma",
    "kana": "アリノマ",
    "name_en": "Alinoma",
-   "reward": "2.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -250,30 +242,6 @@
    "reward_was": ""
   },
   {
-   "slug": "books.apple.com",
-   "name": "Apple Books",
-   "kana": "アップルブックス",
-   "name_en": "Apple Books",
-   "reward": "10.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "apple-music",
-   "name": "Apple Music",
-   "kana": "アップルミュージック",
-   "name_en": "AppleMusic",
-   "reward": "15.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "tv.apple.com",
-   "name": "Apple TV",
-   "kana": "アップルティービー",
-   "name_en": "Apple TV",
-   "reward": "120pt",
-   "reward_was": ""
-  },
-  {
    "slug": "apple-store",
    "name": "Apple公式サイト",
    "kana": "アップル",
@@ -287,14 +255,6 @@
    "kana": "アッシュフォード",
    "name_en": "Ashford",
    "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "autodesk",
-   "name": "Autodesk",
-   "kana": "オートデスク",
-   "name_en": "Autodesk",
-   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -318,7 +278,7 @@
    "name": "BANDEL公式オンラインストア",
    "kana": "バンデル",
    "name_en": "BANDEL",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -350,7 +310,7 @@
    "name": "BEAMS",
    "kana": "ビームス",
    "name_en": "beams",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -366,7 +326,7 @@
    "name": "BEBE MALL",
    "kana": "ベベモール",
    "name_en": "BEBEMALL",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -398,7 +358,7 @@
    "name": "BRAIN SLEEP OFFICIAL SITE",
    "kana": "ブレインスリープ",
    "name_en": "BRAIN SLEEP STORE",
-   "reward": "4.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -422,7 +382,7 @@
    "name": "BURTON",
    "kana": "バートン",
    "name_en": "BURTON",
-   "reward": "5.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -439,14 +399,6 @@
    "kana": "ベストレンズ",
    "name_en": "BestLens",
    "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "bizmates.com",
-   "name": "Bizmates",
-   "kana": "ビズメイツ",
-   "name_en": "Bizmates",
-   "reward": "3,000pt",
    "reward_was": ""
   },
   {
@@ -495,14 +447,6 @@
    "kana": "カグー",
    "name_en": "CAGUUU",
    "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "camp-fire.com",
-   "name": "CAMPFIRE",
-   "kana": "キャンプファイヤー",
-   "name_en": "CAMPFIRE",
-   "reward": "最大2.5%",
    "reward_was": ""
   },
   {
@@ -558,7 +502,7 @@
    "name": "COS（コス）公式オンラインストア",
    "kana": "コス",
    "name_en": "COS",
-   "reward": "2.5%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -582,7 +526,7 @@
    "name": "Cake.jp",
    "kana": "ケーキジェーピー",
    "name_en": "Cake.jp",
-   "reward": "4.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -598,7 +542,7 @@
    "name": "Casadei【海外ストア】",
    "kana": "カサデイ",
    "name_en": "Casadei",
-   "reward": "3.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -626,14 +570,6 @@
    "reward_was": ""
   },
   {
-   "slug": "codashop.com",
-   "name": "Codashop",
-   "kana": "コダショップ",
-   "name_en": "Codashop",
-   "reward": "1.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "codibook.com",
    "name": "Codibook",
    "kana": "コーディブック",
@@ -642,27 +578,11 @@
    "reward_was": ""
   },
   {
-   "slug": "coloso.jp",
-   "name": "Coloso",
-   "kana": "コロソ",
-   "name_en": "Coloso",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "jp.comu.com",
    "name": "Comu",
    "kana": "コミュ",
    "name_en": "Comu",
    "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "coursera",
-   "name": "Coursera",
-   "kana": "コーセラ",
-   "name_en": "Coursera",
-   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -690,27 +610,11 @@
    "reward_was": ""
   },
   {
-   "slug": "cyberghostvpn.com",
-   "name": "CyberGhost VPN",
-   "kana": "サイバーゴースト ブイピーエヌ",
-   "name_en": "CyberGhost VPN",
-   "reward": "20.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "dadway",
    "name": "DADWAY ONLINE SHOP",
    "kana": "ダッドウェイ",
    "name_en": "DADWAY",
    "reward": "4.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "watch-dazn.com",
-   "name": "DAZN",
-   "kana": "ダゾーン",
-   "name_en": "DAZN",
-   "reward": "最大2,000pt",
    "reward_was": ""
   },
   {
@@ -750,7 +654,7 @@
    "name": "DERIT TECH",
    "kana": "デリットテック",
    "name_en": "DERIT TECH",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -758,7 +662,7 @@
    "name": "DHC",
    "kana": "ディーエイチシー",
    "name_en": "dhc",
-   "reward": "2.5%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -782,15 +686,7 @@
    "name": "DJI",
    "kana": "ディージェイアイ",
    "name_en": "DJI",
-   "reward": "最大4.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "premium.dmm.com",
-   "name": "DMM TV（プレミアム会員）",
-   "kana": "ディーエムエム ティーヴィー",
-   "name_en": "DMM TV",
-   "reward": "190pt",
+   "reward": "最大6.0%",
    "reward_was": ""
   },
   {
@@ -838,15 +734,7 @@
    "name": "Desigual【海外ストア】",
    "kana": "デシグアル",
    "name_en": "Desigual",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "disneyplus.com",
-   "name": "Disney+",
-   "kana": "ディズニープラス",
-   "name_en": "Disney+",
-   "reward": "最大12.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -970,14 +858,6 @@
    "reward_was": ""
   },
   {
-   "slug": "exetime.com",
-   "name": "EXETIME",
-   "kana": "エグゼタイム",
-   "name_en": "EXETIME",
-   "reward": "2.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "myearfun.com",
    "name": "EarFun公式サイト",
    "kana": "イヤーファン",
@@ -1034,14 +914,6 @@
    "reward_was": ""
   },
   {
-   "slug": "expressvpn.com",
-   "name": "ExpressVPN",
-   "kana": "エクスプレスヴィーピーエヌ",
-   "name_en": "ExpressVPN",
-   "reward": "17.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "wlens.com",
    "name": "Eyette",
    "kana": "アイエット",
@@ -1086,7 +958,7 @@
    "name": "FOREO.com 【海外ストア】",
    "kana": "フォレオ",
    "name_en": "FOREO",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -1094,7 +966,7 @@
    "name": "FOSSIL",
    "kana": "フォッシル",
    "name_en": "FOSSIL",
-   "reward": "6.5%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -1110,7 +982,7 @@
    "name": "FREAK'S STORE（デイトナパーク）",
    "kana": "フリークスストア（デイトナパーク）",
    "name_en": "FREAK'S STORE（デイトナパーク）",
-   "reward": "3.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -1143,14 +1015,6 @@
    "kana": "フリースタイルワイファイ",
    "name_en": "Free-Style Wi-Fi",
    "reward": "1,500pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "fujisan.co.com",
-   "name": "Fujisan.co.jp",
-   "kana": "フジサンドットシーオードットジェーピー",
-   "name_en": "Fujisan.co.jp",
-   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -1222,7 +1086,7 @@
    "name": "Gap",
    "kana": "ギャップ",
    "name_en": "Gap",
-   "reward": "7.0%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
@@ -1239,14 +1103,6 @@
    "kana": "ゴーシティ",
    "name_en": "Go City",
    "reward": "2.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "workspace.google.com",
-   "name": "Google Workspace",
-   "kana": "グーグルワークプレイス",
-   "name_en": "Google Workspace",
-   "reward": "最大1,530pt",
    "reward_was": ""
   },
   {
@@ -1294,7 +1150,7 @@
    "name": "HARIO NETSHOP",
    "kana": "ハリオネットショップ",
    "name_en": "HARIO NETSHOP",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -1342,7 +1198,7 @@
    "name": "HOKA 公式サイト",
    "kana": "ホカコウシキサイト",
    "name_en": "HOKA",
-   "reward": "3.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -1350,7 +1206,7 @@
    "name": "HP公式オンラインストア",
    "kana": "エイチピー",
    "name_en": "HP",
-   "reward": "3.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -1358,7 +1214,7 @@
    "name": "HUGO BOSS",
    "kana": "ヒューゴボス",
    "name_en": "HUGO BOSS",
-   "reward": "6.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -1390,7 +1246,7 @@
    "name": "Honeys",
    "kana": "ハニーズ",
    "name_en": "Honeys",
-   "reward": "5.5%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -1407,22 +1263,6 @@
    "kana": "ホステルワールド",
    "name_en": "Hostelworld",
    "reward": "2.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "hostinger",
-   "name": "Hostinger",
-   "kana": "ホスティンガー",
-   "name_en": "Hostinger",
-   "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "www.hulu.com-static-disneyplus_set",
-   "name": "Hulu | Disney+ セットプラン",
-   "kana": "フールーディズニープラスセットプラン",
-   "name_en": "Hulu Disney plus set plan",
-   "reward": "290pt",
    "reward_was": ""
   },
   {
@@ -1446,7 +1286,7 @@
    "name": "IPSA 公式オンラインショップ",
    "kana": "イプサ",
    "name_en": "IPSA",
-   "reward": "7.5%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -1454,7 +1294,7 @@
    "name": "ISETAN BEAUTY online",
    "kana": "イセタンビューティーオンライン",
    "name_en": "ISETAN BEAUTY online",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -1462,7 +1302,7 @@
    "name": "Insta360",
    "kana": "インスタサンロクマル",
    "name_en": "Insta360",
-   "reward": "2.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -1602,14 +1442,6 @@
    "reward_was": ""
   },
   {
-   "slug": "jtb-gift.com",
-   "name": "JTBデジタルギフト「してね」",
-   "kana": "ジェイティービーデジタルギフトシテネ",
-   "name_en": "JTBdigitalgiftshitene",
-   "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "jtb.com",
    "name": "JTB国内旅行",
    "kana": "ジェイティービー",
@@ -1650,14 +1482,6 @@
    "reward_was": ""
   },
   {
-   "slug": "justanswer.com",
-   "name": "JustAnswer",
-   "kana": "ジャストアンサー",
-   "name_en": "JustAnswer",
-   "reward": "1,000pt",
-   "reward_was": ""
-  },
-  {
    "slug": "kanademono.design",
    "name": "KANADEMONO",
    "kana": "カナデモノ",
@@ -1670,7 +1494,7 @@
    "name": "KANEBO 公式オンラインショップ",
    "kana": "カネボウ",
    "name_en": "KANEBO",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -1806,7 +1630,7 @@
    "name": "LENSMODE",
    "kana": "レンズモード",
    "name_en": "lensmode",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -1830,7 +1654,7 @@
    "name": "LIFE POCKET STORE",
    "kana": "ライフポケットストア",
    "name_en": "LIFE POCKET STORE",
-   "reward": "10.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -1854,7 +1678,7 @@
    "name": "LN-CC【海外ストア】",
    "kana": "エルエヌシーシー",
    "name_en": "LNCC",
-   "reward": "2.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -1870,7 +1694,7 @@
    "name": "LUNASOL公式オンラインストア",
    "kana": "ルナソル",
    "name_en": "LUNASOL",
-   "reward": "6.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -1878,7 +1702,7 @@
    "name": "LUPIS（ルピス）公式通販",
    "kana": "ルピス",
    "name_en": "LUPIS",
-   "reward": "4.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -1902,7 +1726,7 @@
    "name": "LiberNovo",
    "kana": "リベルノヴォ",
    "name_en": "LiberNovo",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -1950,7 +1774,7 @@
    "name": "MARK & LONA",
    "kana": "マークアンドロナ",
    "name_en": "MARK & LONA",
-   "reward": "4.5%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
@@ -1998,7 +1822,7 @@
    "name": "MR PORTER【海外ストア】",
    "kana": "ミスターポーター",
    "name_en": "MRPORTER",
-   "reward": "最大3.0%",
+   "reward": "最大4.0%",
    "reward_was": ""
   },
   {
@@ -2066,19 +1890,11 @@
    "reward_was": ""
   },
   {
-   "slug": "meshy.ai",
-   "name": "Meshy AI",
-   "kana": "メッシーエーアイ",
-   "name_en": "MeshyAI",
-   "reward": "15.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "meta",
    "name": "Meta",
    "kana": "メタ",
    "name_en": "Meta",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -2166,7 +1982,7 @@
    "name": "NET-A-PORTER【海外ストア】",
    "kana": "ネットアポーター",
    "name_en": "NET-A-PORTER",
-   "reward": "最大2.0%",
+   "reward": "最大4.0%",
    "reward_was": ""
   },
   {
@@ -2198,7 +2014,7 @@
    "name": "Nature Lab Store",
    "kana": "ネイチャーラボストア",
    "name_en": "Nature Lab Store",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -2234,14 +2050,6 @@
    "reward_was": ""
   },
   {
-   "slug": "nordvpn",
-   "name": "NordVPN【海外ストア】",
-   "kana": "ノードブイピーエヌ",
-   "name_en": "NordVPN",
-   "reward": "20.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "nttxstore.jp",
    "name": "OCNオンラインショップ",
    "kana": "オーシーエヌ",
@@ -2262,7 +2070,7 @@
    "name": "ORIHICA",
    "kana": "オリヒカ",
    "name_en": "ORIHICA",
-   "reward": "3.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -2294,7 +2102,7 @@
    "name": "Off-White",
    "kana": "オフホワイト",
    "name_en": "OffWhite",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -2302,7 +2110,7 @@
    "name": "Oisix",
    "kana": "オイシックス",
    "name_en": "Oisix",
-   "reward": "最大4.5%",
+   "reward": "最大1.0%",
    "reward_was": ""
   },
   {
@@ -2334,7 +2142,7 @@
    "name": "P.S.FAオンラインストア",
    "kana": "パーフェクトスーツファクトリー",
    "name_en": "Perfect suit factory",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -2382,7 +2190,7 @@
    "name": "PLST",
    "kana": "プラステ",
    "name_en": "plst",
-   "reward": "1.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -2398,7 +2206,7 @@
    "name": "Palm Angels",
    "kana": "パームエンジェルス",
    "name_en": "Palm Angels",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -2406,7 +2214,7 @@
    "name": "Panasonic Store Plus",
    "kana": "パナソニックストアプラス",
    "name_en": "Panasonic Store Plus",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -2458,19 +2266,11 @@
    "reward_was": ""
   },
   {
-   "slug": "preply.com",
-   "name": "Preply",
-   "kana": "プレプリー",
-   "name_en": "Preply",
-   "reward": "20.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "princesspolly.com",
    "name": "Princess Polly【海外ストア】",
    "kana": "プリンセスポリー",
    "name_en": "Princess Polly",
-   "reward": "3.5%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -2486,7 +2286,7 @@
    "name": "Qieto",
    "kana": "キエト",
    "name_en": "Qieto",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -2514,14 +2314,6 @@
    "reward_was": ""
   },
   {
-   "slug": "readyfor.jp",
-   "name": "READYFOR",
-   "kana": "レディーフォー",
-   "name_en": "READYFOR",
-   "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "reclo.com",
    "name": "RECLO",
    "kana": "リクロ",
@@ -2534,7 +2326,7 @@
    "name": "RF28",
    "kana": "アールエフニジュウハチ",
    "name_en": "RF28",
-   "reward": "6.5%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -2590,7 +2382,7 @@
    "name": "Roberto Cavalli",
    "kana": "ロベルトカヴァリ",
    "name_en": "Roberto Cavalli",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -2606,7 +2398,7 @@
    "name": "Ropping(ロッピング)",
    "kana": "ロッピング",
    "name_en": "Ropping",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -2630,7 +2422,7 @@
    "name": "SAIBOKU公式ショップ",
    "kana": "サイボクコウシキショップ",
    "name_en": "SAIBOKU",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -2670,7 +2462,7 @@
    "name": "SHIPS（シップス）",
    "kana": "シップス",
    "name_en": "SHIPS",
-   "reward": "2.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -2686,7 +2478,7 @@
    "name": "SKAGEN",
    "kana": "スカーゲン",
    "name_en": "SKAGEN",
-   "reward": "7.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -2746,14 +2538,6 @@
    "reward_was": ""
   },
   {
-   "slug": "studying.jp",
-   "name": "STUDYing",
-   "kana": "スタディング",
-   "name_en": "STUDYing",
-   "reward": "7.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "uktsc",
    "name": "SUIT SQUARE",
    "kana": "スーツスクエア",
@@ -2790,7 +2574,7 @@
    "name": "Samsungオンラインショップ",
    "kana": "サムスン",
    "name_en": "Samsung",
-   "reward": "4.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -2798,7 +2582,7 @@
    "name": "Sandisk",
    "kana": "サンディスク",
    "name_en": "SanDisk",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -2814,7 +2598,7 @@
    "name": "Scarosso【海外ストア】",
    "kana": "スカロッソ",
    "name_en": "Scarosso",
-   "reward": "3.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -2862,7 +2646,7 @@
    "name": "Stuart Weitzman【海外ストア】",
    "kana": "スチュアートワイツマン",
    "name_en": "Stuart Weitzman",
-   "reward": "3.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -2879,14 +2663,6 @@
    "kana": "スプリント",
    "name_en": "Suprint",
    "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "surfshark.com",
-   "name": "Surfshark【海外ストア】",
-   "kana": "サーフシャーク",
-   "name_en": "サーフシャーク",
-   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -2918,7 +2694,7 @@
    "name": "TATRAS 公式ストア‎",
    "kana": "タトラス",
    "name_en": "TATRAS",
-   "reward": "3.5%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -2926,7 +2702,7 @@
    "name": "TBSショッピング",
    "kana": "ティービーエスアイショップ",
    "name_en": "tbsishop",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -2934,7 +2710,7 @@
    "name": "TEMU",
    "kana": "テム",
    "name_en": "TEMU",
-   "reward": "最大12.5%",
+   "reward": "最大20.0%",
    "reward_was": ""
   },
   {
@@ -2998,7 +2774,7 @@
    "name": "TSUNAGU内祝い専門店",
    "kana": "ツナグウチイワイセンモンテン",
    "name_en": "TSUNAGU uchiiwaisenmonten",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -3014,7 +2790,7 @@
    "name": "Teva 公式サイト",
    "kana": "テバ",
    "name_en": "Teva",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -3038,7 +2814,7 @@
    "name": "Theory",
    "kana": "セオリー",
    "name_en": "theory",
-   "reward": "2.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3106,14 +2882,6 @@
    "reward_was": ""
   },
   {
-   "slug": "u-next",
-   "name": "U-NEXT",
-   "kana": "ユーネクスト",
-   "name_en": "UNEXT",
-   "reward": "600pt",
-   "reward_was": ""
-  },
-  {
    "slug": "uggaustralia",
    "name": "UGG 公式サイト",
    "kana": "アグ",
@@ -3162,14 +2930,6 @@
    "reward_was": ""
   },
   {
-   "slug": "udemy.com",
-   "name": "Udemy",
-   "kana": "ユーデミー",
-   "name_en": "udemy",
-   "reward": "最大10.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "ultrahuman.com",
    "name": "Ultrahuman Healthcare",
    "kana": "ウルトラヒューマンヘルスケア",
@@ -3190,7 +2950,7 @@
    "name": "VAIOストア",
    "kana": "バイオ",
    "name_en": "VAIO",
-   "reward": "3.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -3242,14 +3002,6 @@
    "reward_was": ""
   },
   {
-   "slug": "vimeo.com",
-   "name": "Vimeo",
-   "kana": "ヴィメオ",
-   "name_en": "Vimeo",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "vision-lens.jp",
    "name": "Vision Lens",
    "kana": "ビジョンレンズ",
@@ -3298,14 +3050,6 @@
    "reward_was": ""
   },
   {
-   "slug": "wowow",
-   "name": "WOWOW",
-   "kana": "ワウワウ",
-   "name_en": "WOWOW",
-   "reward": "1,000pt",
-   "reward_was": ""
-  },
-  {
    "slug": "wondershare.com",
    "name": "Wondershare【海外ストア】",
    "kana": "ワンダーシェア",
@@ -3334,7 +3078,7 @@
    "name": "YAMADAYA STORE",
    "kana": "ヤマダヤストア",
    "name_en": "YAMADAYA STORE",
-   "reward": "5.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3342,7 +3086,7 @@
    "name": "Yogibo（ヨギボー）",
    "kana": "ヨギボー",
    "name_en": "yogibo",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -3366,7 +3110,7 @@
    "name": "Zoff",
    "kana": "ゾフ",
    "name_en": "zoff",
-   "reward": "2.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -3502,7 +3246,7 @@
    "name": "coen ONLINE STORE",
    "kana": "コーエン",
    "name_en": "coen",
-   "reward": "2.5%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -3566,7 +3310,7 @@
    "name": "est（エスト）公式オンラインショップ",
    "kana": "エスト",
    "name_en": "est",
-   "reward": "2.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3590,7 +3334,7 @@
    "name": "fifth",
    "kana": "フィフス",
    "name_en": "fifth",
-   "reward": "5.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3654,7 +3398,7 @@
    "name": "lululemon(ルルレモン)",
    "kana": "ルルレモン",
    "name_en": "lululemon",
-   "reward": "3.0%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -3662,7 +3406,7 @@
    "name": "mix.tokyo",
    "kana": "ミックスドットトウキョウ",
    "name_en": "mix.tokyo",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -3726,7 +3470,7 @@
    "name": "shu uemura",
    "kana": "シュウウエムラ",
    "name_en": "SHU UEMURA",
-   "reward": "7.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -3734,7 +3478,7 @@
    "name": "theory luxe",
    "kana": "セオリーリュクス",
    "name_en": "Theory luxe",
-   "reward": "2.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3790,7 +3534,7 @@
    "name": "『ミレー(MILLET)』公式オンラインストア",
    "kana": "ミレーコウシキオンラインストア",
    "name_en": "MILLET koshiki online store",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -3834,38 +3578,6 @@
    "reward_was": ""
   },
   {
-   "slug": "tiktok.lite.ios",
-   "name": "【iOS】TikTok Lite",
-   "kana": "ティックトックライト",
-   "name_en": "TikTokLite",
-   "reward": "最大1,176pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "evertale.ios",
-   "name": "【iOS】エバーテイル",
-   "kana": "エバーテイル",
-   "name_en": "evertale",
-   "reward": "131pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "stickertown.ios",
-   "name": "【iOS】ステッカータウン：カラーブック パズル",
-   "kana": "ステッカータウンカラーブックパズル",
-   "name_en": "Sticker Town Color Book Puzzle",
-   "reward": "40pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "tokyodebunker.ios",
-   "name": "【iOS】東京ディバンカー",
-   "kana": "トウキョウディバンカー",
-   "name_en": "tokyodebunker",
-   "reward": "90pt",
-   "reward_was": ""
-  },
-  {
    "slug": "fukuya.com",
    "name": "【公式】味の明太子ふくや",
    "kana": "アジノメンタイコフクヤ",
@@ -3886,7 +3598,7 @@
    "name": "【匠本舗】かに本舗",
    "kana": "タクミホンポ カニホンポ",
    "name_en": "takumihonpo kanihonpo",
-   "reward": "4.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -4014,7 +3726,7 @@
    "name": "とんかつさぼてん",
    "kana": "トンカツサボテン",
    "name_en": "tonkatsusaboten",
-   "reward": "2.5%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -4066,14 +3778,6 @@
    "reward_was": ""
   },
   {
-   "slug": "print-gakufu.com",
-   "name": "ぷりんと楽譜",
-   "kana": "プリントガクフ",
-   "name_en": "Print Gakufu",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "min-fx.jp",
    "name": "みんなのFX",
    "kana": "ミンナノエフエックス",
@@ -4118,7 +3822,7 @@
    "name": "アイオープラザ",
    "kana": "アイオープラザ",
    "name_en": "ioplaza",
-   "reward": "最大4.5%",
+   "reward": "最大9.0%",
    "reward_was": ""
   },
   {
@@ -4158,7 +3862,7 @@
    "name": "アウトドア＆フィッシング　ナチュラム",
    "kana": "ナチュラム",
    "name_en": "naturum",
-   "reward": "1.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -4175,14 +3879,6 @@
    "kana": "アカチャンホンポ",
    "name_en": "akachanhonpo",
    "reward": "1.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "agaroot.jp",
-   "name": "アガルートアカデミー",
-   "kana": "アガルートアカデミー",
-   "name_en": "agaroot academy",
-   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -4254,7 +3950,7 @@
    "name": "アットスタイル",
    "kana": "アットスタイル",
    "name_en": "atstyle",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -4270,7 +3966,7 @@
    "name": "アディダス｜adidas 公式オンラインショップ",
    "kana": "アディダス",
    "name_en": "adidas",
-   "reward": "3.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -4326,7 +4022,7 @@
    "name": "アミアミ公式通販",
    "kana": "アミアミ",
    "name_en": "amiami",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -4414,7 +4110,7 @@
    "name": "アンダーアーマー公式サイト",
    "kana": "アンダーアーマー",
    "name_en": "Under Armour",
-   "reward": "3.5%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -4434,19 +4130,11 @@
    "reward_was": ""
   },
   {
-   "slug": "chenri-suzette-shop.com",
-   "name": "アンリ・シャルパンティエ",
-   "kana": "アンリ・シャルパンティエ",
-   "name_en": "Henri Chardentier",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "aveda-jp",
    "name": "アヴェダ",
    "kana": "アヴェダ",
    "name_en": "AVEDA",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -4486,7 +4174,7 @@
    "name": "イイハナ・ドットコム",
    "kana": "イイハナ",
    "name_en": "iihana",
-   "reward": "10.0%",
+   "reward": "11.0%",
    "reward_was": ""
   },
   {
@@ -4622,7 +4310,7 @@
    "name": "ウェブポ",
    "kana": "ウェブポ",
    "name_en": "webpo",
-   "reward": "6.0%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -4726,7 +4414,7 @@
    "name": "エスティ ローダー",
    "kana": "エスティローダー",
    "name_en": "ESTEE LAUDER",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -4742,7 +4430,7 @@
    "name": "エノテカ・オンライン",
    "kana": "エノテカ",
    "name_en": "enoteca",
-   "reward": "1.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -4790,7 +4478,7 @@
    "name": "オシャレウォーカー",
    "kana": "オシャレウォーカー",
    "name_en": "osharewalker",
-   "reward": "7.5%",
+   "reward": "15.0%",
    "reward_was": ""
   },
   {
@@ -4798,7 +4486,7 @@
    "name": "オフィスコム",
    "kana": "オフィスコム",
    "name_en": "officecom",
-   "reward": "最大6.0%",
+   "reward": "最大12.5%",
    "reward_was": ""
   },
   {
@@ -4870,7 +4558,7 @@
    "name": "オーライト",
    "kana": "オーライト",
    "name_en": "Olights",
-   "reward": "6.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -4886,7 +4574,7 @@
    "name": "カシカシ",
    "kana": "カシカシ",
    "name_en": "kashikashi",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -4902,7 +4590,7 @@
    "name": "カタログ通販ベルーナ",
    "kana": "ベルーナ",
    "name_en": "belluna",
-   "reward": "4.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -5026,14 +4714,6 @@
    "reward_was": ""
   },
   {
-   "slug": "hyacca.online",
-   "name": "ギフト HYACCA",
-   "kana": "ギフトヒャッカ",
-   "name_en": "GIFT HYACCA",
-   "reward": "1.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "clasic.jp",
    "name": "クラシコ",
    "kana": "クラシコ",
@@ -5054,7 +4734,7 @@
    "name": "クラランス",
    "kana": "クラランス",
    "name_en": "Clarins",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -5110,7 +4790,7 @@
    "name": "グレゴリー",
    "kana": "グレゴリー",
    "name_en": "Gregory",
-   "reward": "4.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -5158,7 +4838,7 @@
    "name": "コアラマットレス",
    "kana": "コアラマットレス",
    "name_en": "koalamattress",
-   "reward": "3.5%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
@@ -5166,7 +4846,7 @@
    "name": "ココデカウ【日用品通販】",
    "kana": "ココデカウニチヨウヒンツウハン",
    "name_en": "kokodekaunitiyouhintuuhan",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -5174,7 +4854,7 @@
    "name": "コジマネット",
    "kana": "コジマネット",
    "name_en": "kojimanet",
-   "reward": "2.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -5222,7 +4902,7 @@
    "name": "コンビ公式ブランドストア",
    "kana": "コンビ公式ショップ",
    "name_en": "combi",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5270,7 +4950,7 @@
    "name": "サムソナイト公式オンラインストア",
    "kana": "サムソナイト",
    "name_en": "Samsonite",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -5302,7 +4982,7 @@
    "name": "サンデーマウンテン",
    "kana": "サンデーマウンテン",
    "name_en": "Sunday Mountain",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -5326,7 +5006,7 @@
    "name": "サンプル百貨店",
    "kana": "サンプルヒャッカテン",
    "name_en": null,
-   "reward": "1.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5334,7 +5014,7 @@
    "name": "サーモスオンライン",
    "kana": "サーモス",
    "name_en": "thermos",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5402,22 +5082,6 @@
    "reward_was": ""
   },
   {
-   "slug": "smile-zemi.com",
-   "name": "ジャストシステム【スマイルゼミ】（入会）",
-   "kana": "ジャストシステムすまいるぜみ",
-   "name_en": "Just system",
-   "reward": "500pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "smilezemi.com",
-   "name": "ジャストシステム【スマイルゼミ】（資料請求）",
-   "kana": "ジャストシステムスマイルゼミ",
-   "name_en": "justsystemssmilezemi",
-   "reward": "100pt",
-   "reward_was": ""
-  },
-  {
    "slug": "johnmasters-select.com",
    "name": "ジョンマスターオーガニック公式通販サイト",
    "kana": "ジョンマスターズオーガニック",
@@ -5430,7 +5094,7 @@
    "name": "ジョー マローン ロンドン",
    "kana": "ジョーマローンロンドン",
    "name_en": "Jo Malone London",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -5514,19 +5178,11 @@
    "reward_was": ""
   },
   {
-   "slug": "app.adjust.com",
-   "name": "スピークバディ",
-   "kana": "スピークバディ",
-   "name_en": "speakbuddy",
-   "reward": "660pt",
-   "reward_was": ""
-  },
-  {
    "slug": "jp.ch.com",
    "name": "スプリング・ジャパン",
    "kana": "スプリング・ジャパン",
    "name_en": "Spring Japan",
-   "reward": "1.0%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -5558,7 +5214,7 @@
    "name": "スーツのAOKI公式オンラインショップ",
    "kana": "アオキ",
    "name_en": "AOKI",
-   "reward": "12.5%",
+   "reward": "13.5%",
    "reward_was": ""
   },
   {
@@ -5590,7 +5246,7 @@
    "name": "セシール",
    "kana": "セシール",
    "name_en": "cecile",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5598,7 +5254,7 @@
    "name": "セフィーヌ公式オンラインショップ",
    "kana": "セフィーヌ",
    "name_en": "CEFINE",
-   "reward": "6.0%",
+   "reward": "14.0%",
    "reward_was": ""
   },
   {
@@ -5618,19 +5274,11 @@
    "reward_was": ""
   },
   {
-   "slug": "sowxp.com",
-   "name": "ソウ・エクスペリエンス",
-   "kana": "ソウ・エクスペリエンス",
-   "name_en": "sow experience",
-   "reward": "3.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "sony",
    "name": "ソニーストア",
    "kana": "ソニーストア",
    "name_en": "sony sore",
-   "reward": "1.0%",
+   "reward": "2.0%",
    "reward_was": ""
   },
   {
@@ -5650,19 +5298,11 @@
    "reward_was": ""
   },
   {
-   "slug": "sommelier.gift",
-   "name": "ソムリエ＠ギフト",
-   "kana": "ソムリエアットギフト",
-   "name_en": "sommelier＠gift",
-   "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "sourcenext",
    "name": "ソースネクスト",
    "kana": "ソースネクスト",
    "name_en": "SourceNext",
-   "reward": "最大7.5%",
+   "reward": "最大8.5%",
    "reward_was": ""
   },
   {
@@ -5710,7 +5350,7 @@
    "name": "ダイレクトテレショップ",
    "kana": "ダイレクトテレショップ",
    "name_en": "directteleshop",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -5726,7 +5366,7 @@
    "name": "ダンロップスポーツ",
    "kana": "ダンロップスポーツ",
    "name_en": "Dunlop Sports",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -5742,7 +5382,7 @@
    "name": "チュチュアンナ",
    "kana": "チュチュアンナ",
    "name_en": "Tutuanna",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -5798,7 +5438,7 @@
    "name": "テレ東アトミックゴルフ本店",
    "kana": "テレトウアトミックゴルフホンテン",
    "name_en": "Atomic Golf",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -5823,14 +5463,6 @@
    "kana": "ディズニーストア",
    "name_en": "disneystore",
    "reward": "1.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "world-family.co.jp",
-   "name": "ディズニー英語システム",
-   "kana": "ディズニーエイゴシステム",
-   "name_en": "Disney english system",
-   "reward": "200pt",
    "reward_was": ""
   },
   {
@@ -5942,7 +5574,7 @@
    "name": "ナイキオンラインストア",
    "kana": "ナイキ",
    "name_en": "nike",
-   "reward": "3.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5950,7 +5582,7 @@
    "name": "ニューバランス公式オンラインアウトレット",
    "kana": "ニューバランスコウシキオンラインアウトレット",
    "name_en": "New Balance Official Online Outlet",
-   "reward": "1.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5990,7 +5622,7 @@
    "name": "ノートンストア",
    "kana": "ノートンストア",
    "name_en": "Nortron Store",
-   "reward": "19.0%",
+   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -6006,7 +5638,7 @@
    "name": "ハッピーマリリン",
    "kana": "ハッピーマリリン",
    "name_en": "HAPPY MARILYN",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -6042,14 +5674,6 @@
    "reward_was": ""
   },
   {
-   "slug": "harmonick.co.jp",
-   "name": "ハーモニック公式",
-   "kana": "ハーモニック",
-   "name_en": "harmonick",
-   "reward": "3.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "pc-koubou.com",
    "name": "パソコン工房",
    "kana": "パソコンコウボウ",
@@ -6062,7 +5686,7 @@
    "name": "パレモバ公式ストア",
    "kana": "パレモバ",
    "name_en": "palemoba",
-   "reward": "4.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -6082,19 +5706,11 @@
    "reward_was": ""
   },
   {
-   "slug": "tanomana.com",
-   "name": "ヒューマンアカデミー通信講座",
-   "kana": "ヒューマンアカデミーツウシンコウザ",
-   "name_en": "humanacademy tsushinkouza",
-   "reward": "3.5%",
-   "reward_was": ""
-  },
-  {
    "slug": "bic-camera",
    "name": "ビックカメラ.com",
    "kana": "ビックカメラ",
    "name_en": "biccamera",
-   "reward": "1.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -6166,7 +5782,7 @@
    "name": "ファーウェイ公式サイト",
    "kana": "ファーウェイ",
    "name_en": "HUAWEI",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6198,7 +5814,7 @@
    "name": "フォトブックBON",
    "kana": "フォトブックボン",
    "name_en": "photobookbon",
-   "reward": "4.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6242,38 +5858,6 @@
    "reward_was": ""
   },
   {
-   "slug": "booklive-jp",
-   "name": "ブックライブ",
-   "kana": "ブックライブ",
-   "name_en": "booklive",
-   "reward": "1.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "bookhodai.jp",
-   "name": "ブック放題",
-   "kana": "ブックホウダイ",
-   "name_en": "bookhodai",
-   "reward": "125pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "sp.handycomic.jp",
-   "name": "ブッコミ",
-   "kana": "ブッコミ",
-   "name_en": "bukkomi",
-   "reward": "60pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "englishonline.britishcouncil.org",
-   "name": "ブリティッシュ・カウンシル",
-   "kana": "ブリティッシュ・カウンシル",
-   "name_en": "British Council",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "bluetti.com",
    "name": "ブルーティ公式ストア",
    "kana": "ブルーティ",
@@ -6310,7 +5894,7 @@
    "name": "プーマ公式ストア",
    "kana": "プーマ",
    "name_en": "puma",
-   "reward": "7.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6358,15 +5942,7 @@
    "name": "ベネクス公式",
    "kana": "ベネクス",
    "name_en": "venex",
-   "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "benesse.com",
-   "name": "ベネッセコーポレーション",
-   "kana": "ベネッセコーポレーション",
-   "name_en": "benesse",
-   "reward": "600pt",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -6414,7 +5990,7 @@
    "name": "ペリカン石鹸オンラインショップ",
    "kana": "ペリカンセッケンオンラインショップ",
    "name_en": "pelicansekkenonlineshop",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -6430,7 +6006,7 @@
    "name": "ボビイ ブラウン",
    "kana": "ボビイブラウン",
    "name_en": "bobbibrown",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -6438,7 +6014,7 @@
    "name": "ポケトーク公式オンラインストア",
    "kana": "ポケトーク",
    "name_en": "Pocketalk",
-   "reward": "4.5%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -6462,7 +6038,7 @@
    "name": "マイプロテイン",
    "kana": "マイプロテイン",
    "name_en": "myprotein",
-   "reward": "最大14.0%",
+   "reward": "最大16.0%",
    "reward_was": ""
   },
   {
@@ -6470,7 +6046,7 @@
    "name": "マウスコンピューター",
    "kana": "マウスコンピューター",
    "name_en": "mousecomputer",
-   "reward": "3.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -6478,7 +6054,7 @@
    "name": "マカフィー",
    "kana": "カマフィー",
    "name_en": "mcafee",
-   "reward": "15.0%",
+   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -6510,7 +6086,7 @@
    "name": "マルイウェブチャネル",
    "kana": "マルイ",
    "name_en": "marui",
-   "reward": "2.5%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -6566,7 +6142,7 @@
    "name": "メガスポーツオンラインショップ",
    "kana": "メガスポーツオンラインショップ",
    "name_en": "megasports",
-   "reward": "1.5%",
+   "reward": "3.0%",
    "reward_was": ""
   },
   {
@@ -6574,7 +6150,7 @@
    "name": "メガネのOWNDAYS（オンデーズ）公式オンラインストア",
    "kana": "メガネノオンデーズ",
    "name_en": "meganenoowndays",
-   "reward": "16.0%",
+   "reward": "16.5%",
    "reward_was": ""
   },
   {
@@ -6582,7 +6158,7 @@
    "name": "メガネスーパー通販",
    "kana": "メガネスーパー",
    "name_en": "meganesuper",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6654,7 +6230,7 @@
    "name": "ラコステ公式オンラインショップ",
    "kana": "ラコステ",
    "name_en": "Lacoste",
-   "reward": "2.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -6674,19 +6250,11 @@
    "reward_was": ""
   },
   {
-   "slug": "lancome-jp",
-   "name": "ランコム",
-   "kana": "ランコム",
-   "name_en": "lancome",
-   "reward": "7.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "delamer.com",
    "name": "ラ・メール",
    "kana": "ラ・メール",
    "name_en": "La Mer",
-   "reward": "4.0%",
+   "reward": "8.0%",
    "reward_was": ""
   },
   {
@@ -6742,7 +6310,7 @@
    "name": "ルタオ（Letao）",
    "kana": "ルタオ",
    "name_en": "LeTAO",
-   "reward": "4.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -6762,27 +6330,11 @@
    "reward_was": ""
   },
   {
-   "slug": "rarejob.com",
-   "name": "レアジョブ英会話",
-   "kana": "レアジョブエイカイワ",
-   "name_en": "Rare job English conversation",
-   "reward": "1,880pt",
-   "reward_was": ""
-  },
-  {
    "slug": "raycop",
    "name": "レイコップ公式ストア",
    "kana": "レイコップ",
    "name_en": "raycop",
    "reward": "2.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "recochoku.com",
-   "name": "レコチョク",
-   "kana": "レコチョク",
-   "name_en": "recochoku",
-   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -6806,7 +6358,7 @@
    "name": "レノボ・ショッピング",
    "kana": "レノボショッピング",
    "name_en": "Lenovoshopping",
-   "reward": "1.5%",
+   "reward": "7.0%",
    "reward_was": ""
   },
   {
@@ -6830,7 +6382,7 @@
    "name": "レンズアップル",
    "kana": "レンズアップル",
    "name_en": "lensapple",
-   "reward": "3.0%",
+   "reward": "5.5%",
    "reward_was": ""
   },
   {
@@ -6894,7 +6446,7 @@
    "name": "ロクシタン オンラインショップ",
    "kana": "ロクシタン",
    "name_en": "L'Occitane",
-   "reward": "3.5%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -7006,7 +6558,7 @@
    "name": "京王百貨店",
    "kana": "ケイオウヒャッカテン",
    "name_en": "KEIO net shopping",
-   "reward": "5.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -7030,7 +6582,7 @@
    "name": "元禄三年創業　山本山",
    "kana": "ヤマモトヤマ",
    "name_en": "yamamotoyama",
-   "reward": "5.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -7106,14 +6658,6 @@
    "reward_was": ""
   },
   {
-   "slug": "well-stone.info",
-   "name": "家庭教師の銀河",
-   "kana": "カテイキョウシノギンガ",
-   "name_en": "kateikyoushinoginga",
-   "reward": "4,000pt",
-   "reward_was": ""
-  },
-  {
    "slug": "emoor.jp",
    "name": "寝具家具のエムール",
    "kana": "シングカグノエムール",
@@ -7150,7 +6694,7 @@
    "name": "山田養蜂場",
    "kana": "ヤマダヨウホウジョウ",
    "name_en": "yamadayouhoujyou",
-   "reward": "10.0%",
+   "reward": "20.0%",
    "reward_was": ""
   },
   {
@@ -7246,7 +6790,7 @@
    "name": "暮らしのデザイン",
    "kana": "クラシノデザイン",
    "name_en": "Kurahi no Design",
-   "reward": "4.5%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -7254,15 +6798,7 @@
    "name": "有賀園ゴルフONLINE",
    "kana": "アリガエンゴルフオンライン",
    "name_en": "arigaengolfonline",
-   "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "thg.co.jp",
-   "name": "東京法経学院",
-   "kana": "トウキョウホウケイガクイン",
-   "name_en": "tokyouhoukeigakuin",
-   "reward": "5.0%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -7330,22 +6866,6 @@
    "reward_was": ""
   },
   {
-   "slug": "keirin.kdreams.com",
-   "name": "楽天Kドリームス",
-   "kana": "ラクテンケイドリームス",
-   "name_en": "rakutenKdreams",
-   "reward": "50pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "toto.rakuten.com",
-   "name": "楽天toto",
-   "kana": "ラクテントト",
-   "name_en": "Rakuten toto",
-   "reward": "100pt",
-   "reward_was": ""
-  },
-  {
    "slug": "gnavi.co.jp",
    "name": "楽天ぐるなびネット予約",
    "kana": "ラクテングルナビネットヨヤク",
@@ -7410,30 +6930,6 @@
    "reward_was": ""
   },
   {
-   "slug": "pay.rakuten.co.jp",
-   "name": "楽天ペイ実店舗決済",
-   "kana": "ラクテンペイジツテンポケッサイ",
-   "name_en": "rakutenpay",
-   "reward": "1,500pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "magazine.rakuten.co.jp",
-   "name": "楽天マガジン",
-   "kana": "ラクテンマガジン",
-   "name_en": "Rakuten Magazine",
-   "reward": "100pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "music.rakuten.co.jp",
-   "name": "楽天ミュージック",
-   "kana": "ラクテンミュージック",
-   "name_en": "Rakuten music",
-   "reward": "250pt",
-   "reward_was": ""
-  },
-  {
    "slug": "fril.com",
    "name": "楽天ラクマ【WEB版】",
    "kana": "ラクテンラクマ",
@@ -7447,14 +6943,6 @@
    "kana": "ラクテンイチバ",
    "name_en": "rakutenichiba",
    "reward": "0.2%",
-   "reward_was": ""
-  },
-  {
-   "slug": "keiba.rakuten.com",
-   "name": "楽天競馬",
-   "kana": "ラクテンケイバ",
-   "name_en": "Rakuten Keiba",
-   "reward": "250pt",
    "reward_was": ""
   },
   {
@@ -7498,27 +6986,11 @@
    "reward_was": ""
   },
   {
-   "slug": "mangazenkan.com",
-   "name": "漫画全巻ドットコム",
-   "kana": "マンガゼンカンドットコム",
-   "name_en": "Mangazenkan.com",
-   "reward": "3.0%",
-   "reward_was": ""
-  },
-  {
    "slug": "pal-system.co.com",
    "name": "生協の宅配 パルシステム",
    "kana": "セイキョウノタクハイ パルシステム",
    "name_en": "Pal System",
    "reward": "1,000pt",
-   "reward_was": ""
-  },
-  {
-   "slug": "u-can.com",
-   "name": "生涯学習のユーキャン",
-   "kana": "ユーキャン",
-   "name_en": "U-CAN",
-   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -7558,7 +7030,7 @@
    "name": "神戸レタス",
    "kana": "コウベレタス",
    "name_en": "kobelettuce",
-   "reward": "5.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -7567,14 +7039,6 @@
    "kana": "コウベヤオンラインストア",
    "name_en": "kobeya online store",
    "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "kinokuniya",
-   "name": "紀伊國屋書店",
-   "kana": "キノクニヤ",
-   "name_en": "kinokuniya",
-   "reward": "1.0%",
    "reward_was": ""
   },
   {
@@ -7598,7 +7062,7 @@
    "name": "育てるタオル",
    "kana": "ソダテルタオル",
    "name_en": "sodateru towel",
-   "reward": "5.0%",
+   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -7638,7 +7102,7 @@
    "name": "西川ストア公式",
    "kana": "ニシカワストアコウシキ",
    "name_en": "nishikawastorekoushiki",
-   "reward": "8.0%",
+   "reward": "12.0%",
    "reward_was": ""
   },
   {
@@ -7654,7 +7118,7 @@
    "name": "西武・そごう公式オンラインストア e.デパート",
    "kana": "セイブ・ソゴウ",
    "name_en": "seibu sogo",
-   "reward": "1.5%",
+   "reward": "9.0%",
    "reward_was": ""
   },
   {
@@ -7678,7 +7142,7 @@
    "name": "資生堂オンラインストア",
    "kana": "シセイドウオンラインストア",
    "name_en": "shiseido onlinstore",
-   "reward": "3.5%",
+   "reward": "10.0%",
    "reward_was": ""
   },
   {
@@ -7702,7 +7166,7 @@
    "name": "辛子めんたい福さ屋",
    "kana": "カラシメンタイフクサヤ",
    "name_en": "karashimentaikofukusaya",
-   "reward": "5.0%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -7774,7 +7238,7 @@
    "name": "高島屋オンラインストア",
    "kana": "タカシマヤ",
    "name_en": "takashimaya",
-   "reward": "5.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -7782,7 +7246,7 @@
    "name": "高島屋コスメサイトTBEAUT",
    "kana": "タカシマヤコスメサイトティービューティー",
    "name_en": "takashimayacosmesiteTBEAUT",
-   "reward": "5.0%",
+   "reward": "2.5%",
    "reward_was": ""
   }
  ]
