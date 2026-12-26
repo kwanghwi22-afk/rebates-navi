@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -1310,7 +1310,7 @@
    "name": "JAL 国内線航空券",
    "kana": "ジャルコクナイセン",
    "name_en": "JALkokunaisen",
-   "reward": "最大10.0%",
+   "reward": "1.0%",
    "reward_was": ""
   },
   {
@@ -1318,7 +1318,7 @@
    "name": "JAL 国際線航空券",
    "kana": "ジャルコクサイセン",
    "name_en": "jal",
-   "reward": "最大10.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -3454,7 +3454,7 @@
    "name": "ohora",
    "kana": "オホーラ",
    "name_en": "ohora",
-   "reward": "5.5%",
+   "reward": "4.5%",
    "reward_was": ""
   },
   {
@@ -3494,7 +3494,7 @@
    "name": "to/one(トーン)",
    "kana": "トーン",
    "name_en": "to/one",
-   "reward": "4.0%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
@@ -3583,22 +3583,6 @@
    "kana": "アジノメンタイコフクヤ",
    "name_en": "Aji no mentaiko fukuya",
    "reward": "4.5%",
-   "reward_was": ""
-  },
-  {
-   "slug": "osechi-takumihonpo",
-   "name": "【匠本舗】おせち通販",
-   "kana": "タクミホンポ オセチツウハン",
-   "name_en": "takumihonpo osechituhan",
-   "reward": "6.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "kanihonpo-takumihonpo",
-   "name": "【匠本舗】かに本舗",
-   "kana": "タクミホンポ カニホンポ",
-   "name_en": "takumihonpo kanihonpo",
-   "reward": "6.0%",
    "reward_was": ""
   },
   {
@@ -3695,14 +3679,6 @@
    "kana": "スカイラークノタクハイ",
    "name_en": "skylark",
    "reward": "5.0%",
-   "reward_was": ""
-  },
-  {
-   "slug": "benessegift",
-   "name": "たまひよSHOP",
-   "kana": "タマヒヨショップ",
-   "name_en": "tamahiyoshop",
-   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -5870,7 +5846,7 @@
    "name": "ブルーボトルコーヒー",
    "kana": "ブルーボトルコーヒー",
    "name_en": "bluebottlecoffee",
-   "reward": "4.0%",
+   "reward": "2.5%",
    "reward_was": ""
   },
   {
@@ -6358,7 +6334,7 @@
    "name": "レノボ・ショッピング",
    "kana": "レノボショッピング",
    "name_en": "Lenovoshopping",
-   "reward": "7.0%",
+   "reward": "1.5%",
    "reward_was": ""
   },
   {
@@ -7150,7 +7126,7 @@
    "name": "資生堂パーラー公式オンラインショップ",
    "kana": "シセイドウパーラー",
    "name_en": "shiseidoparlour",
-   "reward": "6.0%",
+   "reward": "3.5%",
    "reward_was": ""
   },
   {
