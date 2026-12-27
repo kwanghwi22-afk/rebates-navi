@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -2542,7 +2542,7 @@
    "name": "SUIT SQUARE",
    "kana": "スーツスクエア",
    "name_en": "SUIT SQUARE",
-   "reward": "8.0%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
@@ -2910,7 +2910,7 @@
    "name": "UNITED ARROWS ONLINE",
    "kana": "ユナイテッドアローズ",
    "name_en": "UNITED ARROWS",
-   "reward": "5.0%",
+   "reward": "4.0%",
    "reward_was": ""
   },
   {
@@ -4486,7 +4486,7 @@
    "name": "オリーブヤング公式ストア",
    "kana": "オリーブヤング",
    "name_en": "oliveyoung",
-   "reward": "13.0%",
+   "reward": "5.0%",
    "reward_was": ""
   },
   {
@@ -5510,7 +5510,7 @@
    "name": "トリー バーチ 公式オンラインストア",
    "kana": "トリーバーチ",
    "name_en": "toryburch",
-   "reward": "3.5%",
+   "reward": "6.5%",
    "reward_was": ""
   },
   {
@@ -6942,7 +6942,7 @@
    "name": "洋服の青山オンライン",
    "kana": "ヨウフクノアオヤマオンラインストア",
    "name_en": "youhukunoaoyamaonlinestore",
-   "reward": "8.0%",
+   "reward": "7.5%",
    "reward_was": ""
   },
   {
