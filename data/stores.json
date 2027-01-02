@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "stores": [
   {
    "slug": "mitsui-shopping-park.com",
@@ -246,7 +246,7 @@
    "name": "Apple公式サイト",
    "kana": "アップル",
    "name_en": "apple",
-   "reward": "1.0%",
+   "reward": "最大3.0%",
    "reward_was": ""
   },
   {
